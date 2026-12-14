@@ -75,9 +75,25 @@ The system manages the following student details:
 - Registration Number
 - Year of Study
 
-## 6. Complete Project Structure
+## 6. Application Screenshots
 
-The project is organized into source-code files, interface files, database connection files, and standalone application build folders.
+The following screenshots demonstrate the graphical interface and database structure of the Student Management System.
+
+### 6.1 Student Management System User Interface
+
+This screenshot shows the desktop application interface developed using PyQt5, where users can enter, manage, search, and navigate student records.
+
+![Student Management System User Interface](images/student_interface.png)
+
+### 6.2 SQL Server Database Design
+
+This screenshot demonstrates the database created using Microsoft SQL Server. It shows the `StudentDB` database and its `StudentDetails` table used to store student information.
+
+![Student Management System Database](images/database_design.png)
+
+## 7. Complete Project Structure
+
+The project is organized into source-code files, interface files, database connection files, screenshot resources, and standalone application build folders.
 
 ```text
 StudentManagementSystem/
@@ -97,6 +113,10 @@ StudentManagementSystem/
 ├── README.md
 │
 ├── StudentManagementSystem.spec
+│
+├── images/
+│   ├── student_interface.png
+│   └── database_design.png
 │
 ├── build/
 │   └── StudentManagementSystem/
@@ -122,13 +142,16 @@ StudentManagementSystem/
 | `requirements.txt` | Lists the Python dependencies. |
 | `README.md` | Contains project documentation. |
 | `StudentManagementSystem.spec` | PyInstaller configuration file generated during packaging. |
+| `images/` | Contains screenshots of the application interface and database design. |
+| `student_interface.png` | Screenshot of the Student Management System GUI. |
+| `database_design.png` | Screenshot of the SQL Server database and student table. |
 | `build/` | Contains temporary files generated during the executable build process. |
 | `dist/` | Contains the generated standalone application. |
 | `StudentManagementSystem.exe` | The standalone Windows executable of the Student Management System. |
 
-## 7. Installation and Setup
+## 8. Installation and Setup
 
-### 7.1 Prerequisites
+### 8.1 Prerequisites
 
 To run the application from source code, ensure that the following are installed:
 
@@ -139,7 +162,7 @@ To run the application from source code, ensure that the following are installed
 5. Microsoft ODBC Driver for SQL Server.
 6. PyODBC.
 
-### 7.2 Clone the Repository
+### 8.2 Clone the Repository
 
 Open Command Prompt and execute:
 
@@ -153,7 +176,7 @@ Navigate into the project directory:
 cd StudentManagementSystem
 ```
 
-### 7.3 Install Dependencies
+### 8.3 Install Dependencies
 
 Run:
 
@@ -161,7 +184,7 @@ Run:
 pip install -r requirements.txt
 ```
 
-### 7.4 Configure the Database
+### 8.4 Configure the Database
 
 Open SQL Server Management Studio and create a database named:
 
@@ -189,13 +212,13 @@ CREATE TABLE StudentDetails (
 );
 ```
 
-### 7.5 Configure Database Connection
+### 8.5 Configure Database Connection
 
 Open `database.py` and ensure that the SQL Server connection settings match the installed SQL Server instance.
 
 The application uses Windows Authentication through PyODBC.
 
-### 7.6 Run the Application from Source Code
+### 8.6 Run the Application from Source Code
 
 Execute:
 
@@ -205,11 +228,11 @@ python main.py
 
 The Student Management System graphical interface should open.
 
-## 8. Standalone Windows Application
+## 9. Standalone Windows Application
 
 The project has been packaged into a standalone Windows executable using PyInstaller.
 
-### 8.1 Building the Executable
+### 9.1 Building the Executable
 
 PyInstaller was used to package the application using the following command:
 
@@ -217,13 +240,11 @@ PyInstaller was used to package the application using the following command:
 python -m PyInstaller --onefile --console --clean --noconfirm --name StudentManagementSystem --hidden-import=pyodbc main.py
 ```
 
-### 8.2 Generated Executable
+### 9.2 Generated Executable
 
 After successful packaging, PyInstaller generated the executable in the `dist` directory.
 
-**Executable name:**
-
-`StudentManagementSystem.exe`
+**Executable name:** `StudentManagementSystem.exe`
 
 **Executable location:**
 
@@ -233,7 +254,7 @@ dist/StudentManagementSystem.exe
 
 **Executable size:** Approximately 68 MB.
 
-### 8.3 Running the Standalone Application
+### 9.3 Running the Standalone Application
 
 Navigate to the `dist` folder and double-click:
 
@@ -246,7 +267,7 @@ cd dist
 StudentManagementSystem.exe
 ```
 
-### 8.4 Standalone Application Requirements
+### 9.4 Standalone Application Requirements
 
 Although the application is packaged into an executable, the target computer must still have:
 
@@ -257,7 +278,7 @@ Although the application is packaged into an executable, the target computer mus
 
 The executable packages the Python application and its collected dependencies, but does not include the SQL Server installation or database records.
 
-## 9. Database Design
+## 10. Database Design
 
 The system uses a relational database structure with `StudentDetails` as its main student information table.
 
@@ -265,7 +286,7 @@ The system uses a relational database structure with `StudentDetails` as its mai
 - `regno` is unique for every student.
 - Other fields store personal and academic information.
 
-## 10. Future Improvements
+## 11. Future Improvements
 
 Possible future enhancements include:
 
@@ -277,7 +298,7 @@ Possible future enhancements include:
 - Database backup and restoration.
 - Improved interface design.
 
-## 11. Conclusion
+## 12. Conclusion
 
 The Student Management System demonstrates the application of Python programming, graphical user interface development, and relational database management in solving practical student record-management challenges.
 
@@ -285,7 +306,7 @@ By integrating PyQt5 with Microsoft SQL Server, the project provides a structure
 
 The use of PyInstaller further demonstrates how a Python desktop application can be packaged into a standalone Windows executable for easier distribution and execution.
 
-## 12. Project Information
+## 13. Project Information
 
 **Project Name:** Student Management System
 
