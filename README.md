@@ -83,13 +83,13 @@ The following screenshots demonstrate the graphical interface and database struc
 
 This screenshot shows the desktop application interface developed using PyQt5, where users can enter, manage, search, and navigate student records.
 
-![Student Management System User Interface](images/student_interface.png)
+![Student Management System User Interface](images/database_design.png)
 
 ### 6.2 SQL Server Database Design
 
 This screenshot demonstrates the database created using Microsoft SQL Server. It shows the `StudentDB` database and its `StudentDetails` table used to store student information.
 
-![Student Management System Database](images/database_design.png)
+![Student Management System Database](images/student_interface.png)
 
 ## 7. Complete Project Structure
 
